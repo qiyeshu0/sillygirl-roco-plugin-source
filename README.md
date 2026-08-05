@@ -3,7 +3,7 @@
 本仓库根目录提供了一个兼容 SillyGirl 插件市场协议的洛克插件源：
 
 ```text
-https://github.com/qiyeshu0/sillygirl-qqofficial
+https://github.com/qiyeshu0/sillygirl-roco-plugin-source
 ```
 
 在后台进入「插件市场 → 管理插件源」，粘贴上面的地址并新增。刷新列表后安装「洛克控制台」即可。
