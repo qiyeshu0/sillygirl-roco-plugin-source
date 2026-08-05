@@ -1,0 +1,15 @@
+{
+  "roco_bot": {
+    "id": "roco_bot",
+    "name": "roco_bot",
+    "title": "洛克控制台",
+    "author": "Roco Control Plane",
+    "version": "v2.0.0",
+    "desc": "洛克王国控制台 SillyGirl 单文件市场版，保留原插件的 QQ 官方群、C2C、频道、频道私信、二维码、账号、农场、背包、小游戏、工作流、卡密、管理员和撤回功能。",
+    "class": "洛克王国 QQ官方机器人",
+    "public": true,
+    "path": "plugins/roco_bot.py",
+    "type": "python",
+    "dependencies": []
+  }
+}
